@@ -1,4 +1,4 @@
-[Ericlécio thiago](https://github.com/Ericlecio)
+[Ericlécio Thiago](https://github.com/Ericlecio)
 
 [Vinicius Arruda](https://github.com/vjarruda)
 
