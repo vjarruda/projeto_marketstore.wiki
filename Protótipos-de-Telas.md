@@ -11,3 +11,6 @@
 
 **Tela Especifica do produto**
 ![](https://github.com/vjarruda/projeto_marketstore/blob/0fa6c7873841f109eb3979e36456f9405f7307fe/Prot%C3%B3tipo%20tela%20de%20produtos.png)
+
+**Tela de Perfil**
+![](https://github.com/vjarruda/projeto_marketstore/blob/5183ff2d8baf51d56243fa54e9ca8ea19cf94dd3/Tela(Perfil).png)
